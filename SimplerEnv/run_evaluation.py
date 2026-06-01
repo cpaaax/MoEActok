@@ -64,7 +64,7 @@ if __name__ == "__main__":
 
     parser.add_argument("--ckpt_path", type=str,
                         default="your ckpt path",
-                        help="Path to the action VAE model")
+                        help="Path to the ckpt")
 
     parser.add_argument("--img_encoder_path", type=str, default="your siglip-so400m-patch14-224 path", help="Path to the image encoder")
     parser.add_argument("--head_num", type=int, default=8, help="Number of heads")
