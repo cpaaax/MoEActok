@@ -35,15 +35,26 @@ pip install -r requirements.txt
 
 ### 2. Evaluation on Simpler-Env
 
-**Step 1: Download Model Weights**  
+**Step 1: Install ManiSkill2 real-to-sim environments, Simpler-Env and their dependencies:**
+```bash
+cd {this_repo}/SimplerEnv/ManiSkill2_real2sim
+pip install -e .
+
+cd {this_repo}/SimplerEnv
+pip install -e .
+```
+
+
+**Step 2: Download Model Weights**  
 Before running the evaluation, please download the following models to your local machine:
 * [MoEActok_bridge_weights](https://huggingface.co/cpxu/MoEActok_bridge_weights)
 * [siglip-so400m-patch14-224](https://huggingface.co/google/siglip-so400m-patch14-224)
 
-**Step 2: Run the Evaluation Script**  
+**Step 3: Run the Evaluation Script**  
 Execute the following command to start the evaluation:
 
 ```bash  
+cd {this_repo}/SimplerEnv
 python run_evaluation.py \
     --gpus 0 \
     --img_encoder_path "/path/to/siglip-so400m-patch14-224" \

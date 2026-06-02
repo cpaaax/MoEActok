@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" serverName="baidu4090" remoteFilesAllowedToDisappearOnAutoupload="false" confirmBeforeUploading="false">
+    <option name="confirmBeforeUploading" value="false" />
+    <serverData>
+      <paths name="baidu4090">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/pfs/pfs-ilWc5D/xuchunpu/CVPR_github_code_final/SimplerEnv" local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="slogin">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/aifs4su/zhanqimin/project_x/code/CVPR_github_code_final/SimplerEnv" local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+  </component>
+</project>

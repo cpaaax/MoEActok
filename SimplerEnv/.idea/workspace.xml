@@ -4,11 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7bcf5db8-cdc1-4b46-99a2-5f953fa517a8" name="Changes" comment="" />
+    <list default="true" id="7bcf5db8-cdc1-4b46-99a2-5f953fa517a8" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/vcs.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
@@ -25,7 +30,8 @@
   "keyToString": {
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "last_opened_file_path": "/media/pc/double_ues/CVPR2026_code/SimplerEnv_training_evaluation/evaluation_code/SimplerEnv-OpenVLA-main_vllm_ust4090",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/media/pc/double_ues/CVPR2026_code/SimplerEnv_training_evaluation/CVPR_github_code_final",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -57,7 +63,7 @@
       <updated>1780297847064</updated>
       <workItem from="1780297848103" duration="2013000" />
       <workItem from="1780303990081" duration="670000" />
-      <workItem from="1780314879127" duration="4593000" />
+      <workItem from="1780314879127" duration="14831000" />
     </task>
     <servers />
   </component>
